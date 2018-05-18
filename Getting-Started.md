@@ -14,19 +14,16 @@ in the R subdirectory and using the Run command to begin executing R code. The M
 will pull in other files to build components for a USEEIO model. 
 
 ## Installing the useeiopy Python package
-First, the IO model builder must be [downloaded](https://github.com/USEPA/IO-Model-Builder/releases/)
-and [installed](https://github.com/USEPA/IO-Model-Builder/blob/master/README.md#installation). 
-We recommend the latest release.
-
 useeiopy is the Python package included in the repository. Once the USEEIO files are downloaded and unzipped, we recommend using pip to install it easily. Open a command prompt and enter:
 
 ` pip install -e path_to_unzipped_useeio_folder`
  
-This will identify dependencies and perform the install. To test it, open python window and try
+This will identify dependencies (IO-Model-Builder, pandas) and perform the install. To test it, open python window and try
 
 ``import useeiopy``
 
-If no error is returned then it is installed.
+If no error is returned then it is installed. T
+
 Running the module requires that the proper files are in the appropriate model folder under useeiopy/Model Builds/.
 See the [example script](../blob/master/example/useeiopyExample.py) for more on its use.
 
